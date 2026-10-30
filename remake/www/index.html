@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#08060c">
+<title>我们之间</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="bg"><i></i><i></i><i></i></div>
+<div id="noise"></div>
+
+<div id="app">
+  <!-- ============ 设置 ============ -->
+  <section id="setup" class="screen on">
+    <div class="brand">
+      <h1>我们之间</h1>
+      <p>truth or dare · 双人重制版</p>
+    </div>
+
+    <div>
+      <div class="group-title">你们的称呼</div>
+      <div class="field" style="margin-bottom:10px">
+        <label>玩家 A</label>
+        <input id="nameA" maxlength="8" placeholder="写下第一个名字" autocomplete="off">
+      </div>
+      <div class="field">
+        <label>玩家 B</label>
+        <input id="nameB" maxlength="8" placeholder="再写一个名字" autocomplete="off">
+      </div>
+    </div>
+
+    <div>
+      <div class="group-title">现在的关系</div>
+      <div class="chips" id="stages">
+        <button class="chip" data-stage="crush">暧昧中<b>还在试探</b></button>
+        <button class="chip sel" data-stage="lover">热恋中<b>正上头</b></button>
+        <button class="chip" data-stage="old">老夫老妻<b>什么都懂</b></button>
+      </div>
+    </div>
+
+    <div>
+      <div class="group-title">今晚的尺度</div>
+      <div class="levels" id="levels">
+        <button class="level sel" data-lv="1"><div class="n">清新</div><div class="d">刚认识也玩得下去</div></button>
+        <button class="level" data-lv="2"><div class="n">微醺</div><div class="d">两个人的独处</div></button>
+        <button class="level" data-lv="3"><div class="n">心跳</div><div class="d">靠得很近那种</div></button>
+        <button class="level" data-lv="4"><div class="n">深夜</div><div class="d">记得把门锁好</div></button>
+      </div>
+    </div>
+
+    <button class="btn-main" id="btnStart">开 局</button>
+    <div class="hint">两个人 · 一台手机 · 轮流抽牌<br>所有内容仅存于本机，不上传</div>
+  </section>
+
+  <!-- ============ 游戏 ============ -->
+  <section id="play" class="screen">
+    <div class="topbar">
+      <button class="iconbtn" id="btnBack">‹</button>
+      <div class="counter" id="counter">0 / 0</div>
+      <button class="iconbtn" id="btnFav">♡</button>
+    </div>
+    <div class="segs" id="segs">
+      <button class="seg on" data-mode="mix">混合</button>
+      <button class="seg" data-mode="truth">真心话</button>
+      <button class="seg" data-mode="dare">大冒险</button>
+      <button class="seg" data-mode="quiz">默契</button>
+    </div>
+    <div class="deck" id="deck"></div>
+    <div class="actions">
+      <button class="act" id="btnLike">♡ 收藏</button>
+      <button class="act" id="btnSkip">换一张</button>
+      <button class="act primary" id="btnNext">抽下一张</button>
+    </div>
+  </section>
+</div>
+
+<!-- 收藏面板 -->
+<div id="overlay">
+  <h2 id="ovTitle">收藏夹</h2>
+  <div class="sub" id="ovSub">你舍不得跳过的那些牌</div>
+  <div class="list" id="ovList"></div>
+  <button class="closebtn" id="ovClose">关掉</button>
+</div>
+
+<!-- 计时器 -->
+<div class="big-timer" id="bigTimer">
+  <div class="num" id="btNum">60</div>
+  <p>轻触任意处结束</p>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

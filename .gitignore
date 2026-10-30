@@ -1,0 +1,26 @@
+# ---- 原始 APK（第三方版权内容，不随仓库分发）----
+Couple Game.apk
+
+# ---- 分析产物 / 构建工具链（体积大、可重新生成）----
+_analysis/
+_build/
+*.jdk
+*.zip
+
+# ---- Android 构建输出与密钥（切勿提交）----
+android/build/
+android/assets/
+android/.keystore/
+*.keystore
+*.jks
+*.apk.idsig
+
+# ---- 系统 / 编辑器 ----
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+# ---- 本地助手工作区数据 ----
+.workbuddy/
