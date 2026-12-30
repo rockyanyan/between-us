@@ -1,3 +1,18 @@
+<div align="center">
+
+<img src="docs/banner.png" alt="我们之间 · Between Us" width="100%" />
+
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="badge" />
+<img src="https://img.shields.io/badge/v1.0.0-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="badge" />
+<img src="https://img.shields.io/badge/20%20files-0ea5e9?style=for-the-badge&logo=files&logoColor=white" alt="badge" />
+<img src="https://img.shields.io/badge/android-6366f1?style=for-the-badge" alt="badge" />
+<img src="https://img.shields.io/badge/couple--game-6366f1?style=for-the-badge" alt="badge" />
+<img src="https://img.shields.io/badge/no--permissions-6366f1?style=for-the-badge" alt="badge" />
+
+</div>
+
+---
+
 # 我们之间 · Between Us
 
 一个**纯本地、零权限、零联网**的情侣互动小游戏（真心话 / 大冒险 / 默契考验）。
